@@ -552,3 +552,23 @@ function closeReceipt() {
 ========================= */
 
 updateCart();
+
+
+
+
+function addSaltedCaramel() {
+
+    const flavor = document.getElementById("saltedFlavor").value;
+
+    if (flavor === "") {
+        alert("Silakan pilih varian rasa terlebih dahulu!");
+        return;
+    }
+
+    const name = "Cireng - " + flavor;
+
+    addToCart(name, 15000);
+
+    document.getElementById("saltedFlavor").value = "";
+
+}
